@@ -1,0 +1,12 @@
+.venv/
+venv/
+.idea/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+chroma_db/
+history/
+chat_history/
+*.log
+.DS_Store
